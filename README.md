@@ -15,3 +15,4 @@ A complete learning repository for **Agentic AI** fundamentals. Covers AI agent 
    ```bash
    git clone [https://github.com/Rohith-Itagi7/AI_Agents_foundations.git](https://github.com/Rohith-Itagi7/AI_Agents_foundations.git)
    cd AI_Agents_foundations
+## Repository Structure
